@@ -1,0 +1,29 @@
+import GithubSVG from "./SVGs/GithubSVG";
+import LinkedInSVG from "./SVGs/LinkedInSVG";
+import TwitterSVG from "./SVGs/TwitterSVG";
+// import { format } from 'date-fns'
+
+const Footer = () => {
+  const currentDate = new Date();
+  const year = currentDate.getFullYear();
+
+  return (
+    <footer className="bg-[#FBFBFB] dark:bg-[#1E1E1E] p-10">
+      <div className="w-full md:w-4/5 mx-auto flex flex-col justify-center items-center gap-y-6">
+        <div className="social-links flex gap-x-6 ">
+          <a href="https://github.com/Paapahagan" target="blank">
+            <GithubSVG />
+          </a>
+          <a>
+            <LinkedInSVG />
+          </a>
+        </div>
+        <div className="copyright text-gray-500">
+          &copy; {year} - Paa Kwesi Hagan.
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
